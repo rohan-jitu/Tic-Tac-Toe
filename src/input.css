@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* This tells Tailwind to go up one folder and look at all HTML files */
+@source "../script.js";
