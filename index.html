@@ -22,35 +22,37 @@
 
         <button
           onclick="location.reload()"
-          class="mt-4 px-6 py-2 bg-white rounded-md font-bold border hover:bg-gray-100"
+          class="my-4 px-6 py-2 bg-white rounded-md font-bold border hover:bg-gray-100"
         >
           Play Again
         </button>
       </div>
     </div>
-    <div class="flex justify-center flex-col items-center">
-      <h1 class="text-center mt-10 font-bold text-2xl text-center">
-        Welcome To Tic Tac Toe Game!
-      </h1>
-      <div
-        class="grid grid-cols-[repeat(3,minmax(0,1fr))] grid-rows-[repeat(3,minmax(0,1fr))] h-[40vh] aspect-square bg-amber-100 mx-auto my-10 border-2 mx-auto"
-      >
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
-        <button class="box border text-[10vh]"></button>
+    <main class="mt-[15vh]">
+      <div class="flex justify-center flex-col items-center">
+        <h1 class="text-center mt-10 font-bold text-2xl text-center">
+          Welcome To Tic Tac Toe Game!
+        </h1>
+        <div
+          class="grid grid-cols-[repeat(3,minmax(0,1fr))] grid-rows-[repeat(3,minmax(0,1fr))] h-[40vh] aspect-square bg-amber-100 mx-auto my-10 border-2 mx-auto"
+        >
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+          <button class="box border text-[10vh]"></button>
+        </div>
+        <button
+          id="reset-btn"
+          class="px-3 py-1 bg-amber-300 mx-auto rounded border mb-10 active:border-amber-100"
+        >
+          Reset The Game
+        </button>
       </div>
-      <button
-        id="reset-btn"
-        class="px-3 py-1 bg-amber-300 mx-auto rounded border mb-10 active:border-amber-100"
-      >
-        Reset The Game
-      </button>
-    </div>
+    </main>
   </body>
 </html>
